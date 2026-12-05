@@ -9,7 +9,7 @@ export default function ProfilePage() {
 
         <div className="avatar-wrapper">
           <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOLhttgCQgDLlre7MsCAME2keXOaSC7vJrNlyhf7F0boPlplAkAYzDhFE&s=10"
+            src="https://cdn.tiebreakertimes.com.ph/wp-content/uploads/2026/06/File-photo-Rovelyn-Baterbonia.jpg"
             alt="Profile Picture"
             className="avatar"
           />
